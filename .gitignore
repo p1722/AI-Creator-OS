@@ -1,0 +1,13 @@
+venv/
+.venv/
+*.mp4
+*.wav
+*.mov
+*.avi
+shorts/
+uploads/
+__pycache__/
+*.pyc
+.DS_Store
+client_secret.json
+.streamlit/secrets.toml
